@@ -1,5 +1,6 @@
 src\Form\Field\Select.php
 
+```
 <<<<<<< HEAD
         })
         var isInDataList = data.filter(function(d) {
@@ -16,3 +17,4 @@ src\Form\Field\Select.php
         }
         $(target).trigger('change');
 >>>>>>> f6919bf491f279f58ae1f346bff4985e0f38ae04
+```
